@@ -1,6 +1,8 @@
 # **Project Oblivion.**
 This is a just a python version of some tools and skills of my private SaaS. Main project is a multi agent, modular spring boot project with render workers and node services (asset library).
 
+https://github.com/user-attachments/assets/aa610ed8-b4c3-4b83-93df-3bffbb5e5533
+
 #### Architecture
 <img width="1312" height="2378" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/370d64d8-fbbc-44e8-8cb8-9da05effe876" />
 
